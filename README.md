@@ -1,72 +1,51 @@
 # David Christian Ekene — Personal Portfolio
 
-A responsive personal portfolio for David Christian Ekene, a junior frontend developer.
+A responsive personal portfolio introducing David Christian Ekene, a frontend developer based in Ibadan, Nigeria. The site presents his skills, selected projects, learning experience, genuine personal photographs, and contact links.
 
-## Technologies
-
+## Built with
 - HTML5
 - CSS3
 - JavaScript
-- Responsive Web Design
-- Git and GitHub
 
-## Files
+## Project files
 
 ```text
-dce-personal-portfolio/
+BINCOM-PERSIONAL-WEBSITE/
 ├── index.html
 ├── style.css
 ├── script.js
 ├── README.md
-└── images/
-    ├── me.jpg
-    ├── friends.jpg
-    ├── moment.jpg
-    ├── group.jpg
-    └── another.jpg
+├── file_0000000027348243b245329a86edc3dc.png
+├── IMG-20250807-WA0028.jpg
+├── file_00000000c29471f48be2355124fabab7 (1).png
+├── Screenshot_20250405_221831.jpg
+└── Screenshot_20240908_230154_com.android.gallery3d.jpg
 ```
 
-## Add your real photos
+The five existing image files are referenced directly by `index.html`. Keep their filenames unchanged unless you also update the corresponding image paths in the HTML.
 
-Create an `images` folder beside `index.html` and add five genuine personal photographs:
+## Run locally
 
-- `me.jpg` — your portrait
-- `friends.jpg` — photo with friends
-- `moment.jpg` — favourite moment
-- `group.jpg` — group picture
-- `another.jpg` — another personal photo
+Open `index.html` in a browser. For local development, you can also use a development server such as VS Code Live Server.
 
-The HTML already references these filenames.
+## Before submitting
 
-If your files use PNG instead, change the relevant `src` values in `index.html`.
+- Open the live website on both mobile and desktop screen sizes.
+- Check that all five personal photographs load correctly.
+- Test the mobile navigation menu.
+- Open every project link and confirm it leads to the intended project.
+- Test the email, LinkedIn, and GitHub links.
+- Check spelling, accessibility, and page layout.
+- Confirm the deployed Vercel site reflects the latest GitHub commit.
 
-Use genuine photographs for the assessment rather than stock or unrelated internet images.
+## Links
 
-## Run
+- Portfolio: https://my-persional-website.vercel.app/
+- GitHub: https://github.com/DCE-code
+- LinkedIn: https://www.linkedin.com/in/christian-david-479650311
+- DCE Studio: https://dce-studio.vercel.app/
+- Squires Estates Concept: https://squires-estates-concept.vercel.app/
 
-Open `index.html` in a browser, or use a local development server such as VS Code Live Server.
+## Accuracy
 
-## Before submission
-
-- Add the five genuine photographs.
-- Check the portrait and gallery images.
-- Test navigation on mobile and desktop.
-- Test all project links.
-- Test email, LinkedIn and GitHub links.
-- Confirm project descriptions are accurate.
-- Check keyboard navigation and responsive layout.
-- Commit and push the final files to GitHub.
-
-## Project links
-
-DCE Studio: https://dce-studio.vercel.app/
-
-Squires Estates Concept: https://squires-estates-concept.vercel.app/
-
-GitHub: https://github.com/DCE-code
-
-LinkedIn: https://www.linkedin.com/in/christian-david-479650311
-
-## Important
-
-The portfolio intentionally presents David as a junior developer and does not claim professional experience that has not been established.
+Project descriptions and skills are presented conservatively to reflect practical learning and work completed. The portfolio expresses interest in mobile application development training without claiming prior professional mobile-development experience.
